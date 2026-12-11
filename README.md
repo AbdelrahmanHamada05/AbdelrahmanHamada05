@@ -12,15 +12,4 @@ Electronics & Communication Engineering Student at Cairo University.
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://AbdelrahmanHamada05.github.io/Abdelrahman-Hamada-Portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbdelrahmanHamada05)
 
-My main interests include:
-- 🔧 Developing Embedded C firmware and reusable peripheral drivers.
-- ⚙️ Building real-time applications using RTOS concepts and task-based architectures.
-- 🚗 Developing automotive embedded systems, sensor interfaces, and control logic.
-- 🔌 Working with communication protocols including UART, SPI, I2C, and CAN.
-- 💻 Designing and verifying digital systems using Verilog and SystemVerilog.
-- 🧪 Integrating hardware and software, debugging, and validating embedded systems.
-I'm also involved in technical activities through the IEEE Cairo University Student Branch and the Cairo University Eco-Racing Team.
-
-Currently focused on: Embedded Firmware Engineering, STM32 development, RTOS, and digital design.
-
 </div>
